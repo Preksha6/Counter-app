@@ -1,0 +1,81 @@
+*{
+    padding: 0;
+    margin: 0;
+    background-color: #93C572;
+}
+
+body{
+    
+    padding: 2rem;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+}
+h1{
+    text-align: center;
+    color: bisque;
+    background-color: #4c673a;
+    padding: 10px;;
+}
+.count{
+    padding: 75px;
+    font-size: 75px;
+    background-color: #C1E899;
+    color: #5D6E1E;
+    display: flex;
+    justify-content: space-around;
+    justify-items: center;
+    align-items: center;
+    position:relative;
+    top:50px;
+    
+}
+.buttoncontainer{
+    position:absolute;
+    top: 350px;
+    display: flex;
+    justify-content: space-evenly;
+    justify-items: center;
+    align-items: center;
+    padding: 50px;
+    
+}
+.increment{
+    padding: 10px;
+    background-color:#9A6735;
+    color: bisque;
+    border-radius: 5px;
+    border:none;
+}
+.decrement{
+    padding: 10px;
+    background-color:#55883B;
+    color: bisque;
+    border-radius: 5px;
+    border:none;
+}
+.reset{
+    padding: 10px;
+    background-color: #444c4c;;
+    color: bisque;
+    border-radius: 5px;
+    border:none;
+}
+button:hover{
+    cursor: pointer;
+}
+
+.increment:hover{
+    background-color:#48321d;
+}
+
+.decrement:hover{
+    background-color:#354f28;
+}
+
+.reset:hover{
+   background-color:#2a2d2d;
+}
